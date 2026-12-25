@@ -1,26 +1,14 @@
-# Starter kit: build an app with an AI agent
+# Start here: send this message to your AI agent
 
-One message that starts your app, and ten house rules that keep you in charge. It goes with the videos on the Giving Agentic YouTube channel. You don't need to write any code.
+You need one agent: the Claude Duet app, or Dot in the ChatGPT app. Both need a paid plan. You don't need to write any code.
 
-## Before you start
+1. **Copy the message** in the grey box below. Tap the two small squares in the box's top right corner.
+2. **Open your agent.** In Claude Duet, open the menu, tap New channel, and give it any name for now. A channel is a chat just for this app. In ChatGPT, open your chat with Dot.
+3. **Paste it and send it.** Leave the blanks in [square brackets]. Your agent will ask you about them.
 
-- **An AI agent.** The videos use two: Claude Duet, which has its own phone app, and Dot, ChatGPT's agent, which you set up inside the ChatGPT app. Pick one. Both need a paid plan.
-- **A free GitHub account, connected to your agent.** GitHub is where your app's code is kept. Not sure how to connect it? Ask your agent: "How do I connect my GitHub account to you?"
+## Copy this message
 
-## How to use it
-
-1. Copy the block under "Copy this" below. The copy button is in its top right corner.
-2. In Claude Duet, make a new channel just for this app. In ChatGPT, open your chat with Dot.
-3. Paste it in, but don't send it yet.
-4. Scroll back up to the top of your message and replace the five parts in [square brackets] with your own answers. These were ours:
-    - My idea: a virtual pet game. Pick a puppy, then feed it and pat it.
-    - Who it's for: us and our friends
-    - Where it should run first: iPhone
-    - Do I have a Mac: no
-    - What I'm happy to spend: nothing yet
-5. Send it. Your agent asks a few questions first. At the end of each stage, reply "okay" or say what to change.
-
-## Copy this: kickoff prompt and house rules
+Tap the two small squares, top right. Not there? Press and hold the text, select all of it and copy. You don't need a GitHub account to copy it.
 
 ~~~text
 I want to build an app with your help. I'm learning, so explain each step in plain words and always tell me what's next.
@@ -30,7 +18,12 @@ Who it's for: [me / friends / anyone]
 Where it should run first: [iPhone / web / not sure]
 Do I have a Mac: [yes / no]. What I'm happy to spend: [nothing yet / a little]
 
-Work through these stages one at a time, and wait for my okay at the end of each:
+Start like this:
+- If I've left anything above in [square brackets], your first reply is one short message that asks me for it.
+- In that same reply, tell me whether you can save to my GitHub. If you can't, help me make a free account or connect it, one step at a time. If you can't make the private repository yourself, tell me exactly how to make an empty one.
+- Once that's sorted, go straight to stage 1.
+
+Then work through these stages one at a time, and wait for my okay at the end of each:
 1. Vision: ask me up to five questions, then write a one-page vision.
 2. Spec: list the screens, what each one does, what data the app keeps, and what is left out of version 1.
 3. Mockups: make clickable mockups of every screen on a private page that only I can open, so I can try them on my phone.
@@ -54,9 +47,31 @@ House rules:
 10. Teach as you go. Give me one line on why for each step.
 ~~~
 
-## House rules on their own
+## What happens next
 
-Already started your app? Paste this to your agent instead.
+1. **Your agent asks about your app.** Short answers are fine. Ours were:
+    - My idea: a virtual pet game. Pick a puppy, then feed it and pat it.
+    - Who it's for: us and our friends
+    - Where it should run first: iPhone
+    - Do I have a Mac: no
+    - What I'm happy to spend: nothing yet
+2. **It checks that it can save to your GitHub.** GitHub is where your app's code is kept, and an account is free. If yours isn't connected, your agent helps you.
+3. **It works through five stages:** vision, spec, mockups, artwork and a plan. It stops after each one. Reply "okay", or say what to change.
+
+Lost at any point? Send your agent this: "What's my very next step? Give me just one." Add a screenshot if you can.
+
+## If your agent can't reach your GitHub
+
+Make a free account at github.com first. Then:
+
+- **Claude Duet:** in a web browser, sign in at claude.ai/customize/connectors with the same account you use for Duet. Choose GitHub Integration, then Connect.
+- **Dot:** in the ChatGPT app, open Dot's profile, then Customize, then Plugins. Search for GitHub and install it.
+
+Then go back to your agent and say: "I've connected GitHub. Can you check?" Menus move, so if yours looks different, send your agent a screenshot.
+
+## Already started your app?
+
+Your agent may not have the house rules yet. They're the ten rules at the end of the message above, and they keep the big decisions with you. Paste this to your agent.
 
 ~~~text
 Follow these house rules for the rest of this project, and save them in my GitHub repository in a file called AGENTS.md.
@@ -75,10 +90,10 @@ Follow these house rules for the rest of this project, and save them in my GitHu
 
 ## Good to know
 
-Two words in the kit may be new. A repository is your app's folder on GitHub. TestFlight is Apple's app for trying iPhone apps before they're released.
+A few words may be new. To deploy means to put your app online. A repository is your app's folder on GitHub. A spec is the list of what your app will do. Mockups are screens you can tap through before the real app is built. TestFlight is Apple's app for trying iPhone apps before they're released.
 
 House rules are instructions, not locks. A good agent will usually follow them, but it can still slip, so read what it asks you before you say yes.
 
-You're welcome to use and change this kit for your own apps.
+This kit goes with the videos on the Giving Agentic YouTube channel. You're welcome to use and change it for your own apps.
 
 Giving Agentic is an independent channel. It isn't affiliated with, sponsored by or endorsed by Anthropic, OpenAI, GitHub or any other company named here.
